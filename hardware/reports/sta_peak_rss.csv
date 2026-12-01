@@ -1,0 +1,8 @@
+design_point,peak_sta_rss_mb,sys_used_mb,minutes,rc,sections
+dp2_8b_lut,5737,6950,59,0,16
+dp4_4b_pwl,3089,4364,24,0,16
+dp5_4b_lut,2974,4161,14,0,16
+dp3_8b_pwl,5881,7135,44,0,16
+lstm_8b_lut,4612,5337,9,0,16
+dp2_8b_lut_ungated,5676,6351,10,0,16
+dp2_8b_lut_iso48,5660,6273,25,0,16

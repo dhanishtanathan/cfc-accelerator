@@ -1,0 +1,40 @@
+# Environment capture — 2026-08-13T16:11:22Z
+# repo commit: d899cd70f80ab0551a55c3b943298bad7bbf4b5e
+# repo dirty:  20 file(s) modified
+
+## host
+Linux DESKTOP-1QF36OC 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+wsl: Ubuntu-24.04
+
+## python side (cfc-env)
+Python 3.12.3
+torch 2.12.1+cu130
+numpy 2.5.1
+pandas 3.0.3
+matplotlib 3.11.0
+ncps 0.0.2
+
+## simulation / lint (outside nix-shell)
+Icarus Verilog version 12.0 (stable) ()
+Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+
+## PDK (volare)
+sky130 version hash: 0fe599b2afb6708d281543108caf8310912f54af
+
+## nix flake lock (openlane2)
+c922b53ad814feefd9b32a294ddd93d36aff2232fb3ef5d04606e4af084a6496  /home/dhanishta/openlane2/flake.lock
+openlane2 repo commit: a7b0e6dba75ee7e891ff3d7824b29473d9cad289
+warning: In a derivation named 'neovim-unwrapped-0.9.5', 'structuredAttrs' disables the effect of the derivation attribute 'disallowedRequisites'; use 'outputChecks.<output>.disallowedRequisites' instead
+warning: Using 'builtins.derivation' to create a derivation named 'devshell-env.bash' that references the store path '/nix/store/i1aw9jjgxcvyd642s12kw3iasmarwd42-source' without a proper context. The resulting derivation will not have a correct store reference, so this is unreliable and may stop working in the future.
+
+## EDA toolchain (inside nix-shell)
+OpenLane v2.3.10
+
+Copyright ©2020-2023 Efabless Corporation and other contributors.
+Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)
+edf00dff99f6c40d67a30c0e22a8191c5d2ed9d6 
+2.6.0
+8.3.489
+Netgen 1.5.278 compiled on Sun Sep 29 13:29:03 UTC 2024
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+KLayout 0.29.4

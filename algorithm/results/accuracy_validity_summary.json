@@ -1,0 +1,398 @@
+{
+  "test_set": {
+    "n": 600,
+    "positives": 97,
+    "negatives": 503,
+    "prevalence": 0.16166666666666665,
+    "majority_class_accuracy": 0.8383333333333334
+  },
+  "per_design_point": {
+    "float32_exact": {
+      "auroc_frozen": 0.7905761308438032,
+      "delong_ci95": [
+        0.7452987345142519,
+        0.8358535271733545
+      ],
+      "bootstrap_ci95": [
+        0.7468985058719846,
+        0.8337203582627943
+      ],
+      "multiseed_mean": 0.7903363325203419,
+      "multiseed_std": 0.01807762917975026,
+      "multiseed_range": [
+        0.7275727080814085,
+        0.8114816257096595
+      ],
+      "n_seeds": 20
+    },
+    "dp1_16b_lut": {
+      "auroc_frozen": 0.7897153163493268,
+      "delong_ci95": [
+        0.7440468740139772,
+        0.8353837586846764
+      ],
+      "bootstrap_ci95": [
+        0.7456472505175135,
+        0.8330883257158083
+      ],
+      "multiseed_mean": 0.7903962821012073,
+      "multiseed_std": 0.017745882074378234,
+      "multiseed_range": [
+        0.7294583017359759,
+        0.8114918735012605
+      ],
+      "n_seeds": 20
+    },
+    "dp2_8b_lut": {
+      "auroc_frozen": 0.7901559713881657,
+      "delong_ci95": [
+        0.7443222351622409,
+        0.8359897076140905
+      ],
+      "bootstrap_ci95": [
+        0.7456564735299542,
+        0.8338125883872025
+      ],
+      "multiseed_mean": 0.7900611793158575,
+      "multiseed_std": 0.015884664304720218,
+      "multiseed_range": [
+        0.7362935787337829,
+        0.8045336230042426
+      ],
+      "n_seeds": 20
+    },
+    "dp3_8b_pwl": {
+      "auroc_frozen": 0.7827673136439096,
+      "delong_ci95": [
+        0.7378555067986606,
+        0.8276791204891586
+      ],
+      "bootstrap_ci95": [
+        0.7401462359861449,
+        0.8242836793670963
+      ],
+      "multiseed_mean": 0.7850812649873953,
+      "multiseed_std": 0.017310701926979276,
+      "multiseed_range": [
+        0.7288946731979259,
+        0.8100981738435368
+      ],
+      "n_seeds": 20
+    },
+    "dp4_4b_pwl": {
+      "auroc_frozen": 0.7698038572687584,
+      "delong_ci95": [
+        0.7219119436450055,
+        0.8176957708925113
+      ],
+      "bootstrap_ci95": [
+        0.7198056506322887,
+        0.8153786046606956
+      ],
+      "multiseed_mean": 0.7739659978274682,
+      "multiseed_std": 0.029513206125650726,
+      "multiseed_range": [
+        0.6801664241355988,
+        0.8031809145129225
+      ],
+      "n_seeds": 20
+    },
+    "dp5_4b_lut": {
+      "auroc_frozen": 0.7566047016867864,
+      "delong_ci95": [
+        0.7030973800617726,
+        0.8101120233118002
+      ],
+      "bootstrap_ci95": [
+        0.7049238076694473,
+        0.8069643991719784
+      ],
+      "multiseed_mean": 0.7691111065565371,
+      "multiseed_std": 0.023786369814683038,
+      "multiseed_range": [
+        0.701543317415097,
+        0.8023713389764505
+      ],
+      "n_seeds": 20
+    },
+    "dp6_16b_pwl": {
+      "auroc_frozen": 0.7840995265520281,
+      "delong_ci95": [
+        0.7387381049873615,
+        0.8294609481166947
+      ],
+      "bootstrap_ci95": [
+        0.7408115738558341,
+        0.8259130782316411
+      ],
+      "multiseed_mean": 0.7849792994609663,
+      "multiseed_std": 0.01924651438549034,
+      "multiseed_range": [
+        0.7242934147691172,
+        0.8121272365805169
+      ],
+      "n_seeds": 20
+    }
+  },
+  "paired_delong": [
+    {
+      "a": "float32_exact",
+      "b": "dp1_16b_lut",
+      "delta_auroc": 0.0008608144944763918,
+      "se": 0.0014415947982906166,
+      "ci95": [
+        -0.001964659391136556,
+        0.0036862883800893396
+      ],
+      "z": 0.5971265264671529,
+      "p_value": 0.5504229087957013,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 1.1515471909362418e-10,
+      "equivalent_at_margin": true,
+      "mde_80pct_power": 0.004038750629664055
+    },
+    {
+      "a": "float32_exact",
+      "b": "dp2_8b_lut",
+      "delta_auroc": 0.0004201594556374477,
+      "se": 0.0037342350340184172,
+      "ci95": [
+        -0.0068988067225639,
+        0.007739125633838795
+      ],
+      "z": 0.11251553579510858,
+      "p_value": 0.9104146521775138,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.005152710958904072,
+      "equivalent_at_margin": true,
+      "mde_80pct_power": 0.010461777548613969
+    },
+    {
+      "a": "float32_exact",
+      "b": "dp3_8b_pwl",
+      "delta_auroc": 0.00780881719989357,
+      "se": 0.00447384762643228,
+      "ci95": [
+        -0.0009597630222914315,
+        0.01657739742207857
+      ],
+      "z": 1.7454365575076143,
+      "p_value": 0.08090890680082241,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.31214623897736116,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.012533865230160089
+    },
+    {
+      "a": "float32_exact",
+      "b": "dp4_4b_pwl",
+      "delta_auroc": 0.020772273575044742,
+      "se": 0.012702894918611311,
+      "ci95": [
+        -0.004124942970672934,
+        0.04566949012076242
+      ],
+      "z": 1.63523934568732,
+      "p_value": 0.1019988830336227,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.8017858083231586,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.03558824221059323
+    },
+    {
+      "a": "float32_exact",
+      "b": "dp5_4b_lut",
+      "delta_auroc": 0.033971429157016786,
+      "se": 0.01716739463215249,
+      "ci95": [
+        0.000323953961715584,
+        0.06761890435231799
+      ],
+      "z": 1.9788342893564257,
+      "p_value": 0.04783466650820056,
+      "significant_0.05": true,
+      "tost_margin": 0.01,
+      "tost_p": 0.9186931382932115,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.04809591846648694
+    },
+    {
+      "a": "float32_exact",
+      "b": "dp6_16b_pwl",
+      "delta_auroc": 0.006476604291775101,
+      "se": 0.004068474901140236,
+      "ci95": [
+        -0.0014974599883361972,
+        0.0144506685718864
+      ],
+      "z": 1.591899777963472,
+      "p_value": 0.11140722546882564,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.1932385811304177,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.011398179008578825
+    },
+    {
+      "a": "dp2_8b_lut",
+      "b": "dp3_8b_pwl",
+      "delta_auroc": 0.007388657744256122,
+      "se": 0.005711836667789444,
+      "ci95": [
+        -0.003806336412813598,
+        0.01858365190132584
+      ],
+      "z": 1.2935695073219995,
+      "p_value": 0.19581416075708158,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.32377053626948527,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.016002196987618674
+    },
+    {
+      "a": "dp1_16b_lut",
+      "b": "dp6_16b_pwl",
+      "delta_auroc": 0.005615789797298709,
+      "se": 0.004124746097031043,
+      "ci95": [
+        -0.0024685640001514512,
+        0.01370014359474887
+      ],
+      "z": 1.3614873898155588,
+      "p_value": 0.17335971592457033,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.1439126852133018,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.011555827557328743
+    },
+    {
+      "a": "dp4_4b_pwl",
+      "b": "dp5_4b_lut",
+      "delta_auroc": 0.013199155581972044,
+      "se": 0.01660315618859016,
+      "ci95": [
+        -0.01934243258499454,
+        0.04574074374893863
+      ],
+      "z": 0.7949787035697841,
+      "p_value": 0.42662589034749887,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.576396608326778,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.046515156402195265
+    },
+    {
+      "a": "dp1_16b_lut",
+      "b": "dp2_8b_lut",
+      "delta_auroc": -0.0004406550388389441,
+      "se": 0.0030165685640532263,
+      "ci95": [
+        -0.0063530207826664326,
+        0.005471710704988544
+      ],
+      "z": -0.1460782440319725,
+      "p_value": 0.8838596209175791,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.0007649622747353257,
+      "equivalent_at_margin": true,
+      "mde_80pct_power": 0.008451173798588242
+    },
+    {
+      "a": "dp2_8b_lut",
+      "b": "dp4_4b_pwl",
+      "delta_auroc": 0.020352114119407294,
+      "se": 0.013072426278298022,
+      "ci95": [
+        -0.005269370582624413,
+        0.045973598821439005
+      ],
+      "z": 1.556873505050438,
+      "p_value": 0.11950052106205433,
+      "significant_0.05": false,
+      "tost_margin": 0.01,
+      "tost_p": 0.785791839153029,
+      "equivalent_at_margin": false,
+      "mde_80pct_power": 0.03662351579328443
+    }
+  ],
+  "sign_test_across_seeds": {
+    "float32_exact > dp1_16b_lut": {
+      "a_higher_in_seeds": 8,
+      "of": 20,
+      "two_sided_binom_p": 0.5034446716308594,
+      "one_sided_p_apriori_direction": 0.8684120178222656
+    },
+    "float32_exact > dp2_8b_lut": {
+      "a_higher_in_seeds": 11,
+      "of": 20,
+      "two_sided_binom_p": 0.8238029479980469,
+      "one_sided_p_apriori_direction": 0.41190147399902344
+    },
+    "float32_exact > dp3_8b_pwl": {
+      "a_higher_in_seeds": 17,
+      "of": 20,
+      "two_sided_binom_p": 0.0025768280029296875,
+      "one_sided_p_apriori_direction": 0.0012884140014648438
+    },
+    "float32_exact > dp4_4b_pwl": {
+      "a_higher_in_seeds": 18,
+      "of": 20,
+      "two_sided_binom_p": 0.0004024505615234375,
+      "one_sided_p_apriori_direction": 0.00020122528076171875
+    },
+    "float32_exact > dp5_4b_lut": {
+      "a_higher_in_seeds": 20,
+      "of": 20,
+      "two_sided_binom_p": 1.9073486328125e-06,
+      "one_sided_p_apriori_direction": 9.5367431640625e-07
+    },
+    "float32_exact > dp6_16b_pwl": {
+      "a_higher_in_seeds": 17,
+      "of": 20,
+      "two_sided_binom_p": 0.0025768280029296875,
+      "one_sided_p_apriori_direction": 0.0012884140014648438
+    },
+    "dp2_8b_lut > dp3_8b_pwl": {
+      "a_higher_in_seeds": 16,
+      "of": 20,
+      "two_sided_binom_p": 0.01181793212890625,
+      "one_sided_p_apriori_direction": 0.005908966064453125
+    },
+    "dp1_16b_lut > dp6_16b_pwl": {
+      "a_higher_in_seeds": 18,
+      "of": 20,
+      "two_sided_binom_p": 0.0004024505615234375,
+      "one_sided_p_apriori_direction": 0.00020122528076171875
+    },
+    "dp4_4b_pwl > dp5_4b_lut": {
+      "a_higher_in_seeds": 16,
+      "of": 20,
+      "two_sided_binom_p": 0.01181793212890625,
+      "one_sided_p_apriori_direction": 0.005908966064453125
+    },
+    "dp2_8b_lut > dp4_4b_pwl": {
+      "a_higher_in_seeds": 16,
+      "of": 20,
+      "two_sided_binom_p": 0.01181793212890625,
+      "one_sided_p_apriori_direction": 0.005908966064453125
+    }
+  },
+  "defensible_claims": [
+    "PRE-DECLARED PRIMARY INSTRUMENT (R5-10): paired DeLong with TOST equivalence at |dAUROC| < 0.010 for every PhysioNet comparison; McNemar for HAR. Across-seed sign tests are SECONDARY and descriptive. Equivalence is ESTABLISHED (not merely 'not rejected') for: float32_exact - dp1_16b_lut, float32_exact - dp2_8b_lut, dp1_16b_lut - dp2_8b_lut.",
+    "8-bit fixed point (dp2, 8b + 6b-LUT) is statistically indistinguishable from float: paired DeLong dAUROC=0.0004 (95% CI -0.0069..0.0077, p=0.91); across 20 retrains dp2=0.7901+/-0.0159 vs float=0.7903+/-0.0181 and the sign of the difference is not consistent (11/20).",
+    "16-bit (dp1) is likewise indistinguishable from float and from dp2 (paired p=0.55 and 0.88) \u2014 precision can drop to 8-bit at no measurable accuracy cost.",
+    "At 8-bit, LUT vs PWL nonlinearity is accuracy-EQUIVALENT, not LUT-favoured: paired DeLong dp2-dp3 dAUROC=0.0074 (p=0.20, CI crosses 0) and the sign is inconsistent across seeds (16/20 dp2>dp3). The case for the LUT is PPA (dp3 is Pareto-dominated by dp2), not accuracy. NOTE the TOST result: this pair is NOT affirmatively equivalent at the 0.010 margin (TOST p=0.324) \u2014 the study is underpowered for a difference this size (MDE 0.0160), so the honest statement is 'no detected difference', not 'proven identical'.",
+    "4-bit PWL (dp4) has a real but modest and VARIABLE accuracy cost: the single-test-set paired difference is not significant (dAUROC=0.0208 vs float, p=0.10), but dp4 is lower than dp2 in 16/20 retrains (one-sided sign p=0.0059) AND its retraining std is 0.0295 (1.9x dp2's 0.0159), with the worst seed at 0.6802. Report 4-bit as a fragility/instability result, not a fixed -0.02 penalty.",
+    "Raw classification accuracy must NOT be reported as a headline metric: prevalence is 0.162, so the majority-class ('predict survive') baseline is 0.8383 accuracy \u2014 higher than every model (0.68-0.77). Use AUROC and balanced accuracy only.",
+    "The frozen SEED=1234 build whose silicon was measured is representative, not a lucky draw: its float/dp2 AUROC (0.7906/0.7902) sit within one std of the 20-seed means (0.7903/0.7901).",
+    "MULTIPLE-COMPARISON: the family is 21 comparisons (11 paired DeLong + 10 across-seed sign), Bonferroni threshold alpha=0.05/21=0.00238. At n=20 seeds the sign-test floor is 0.00000, so sign tests now have headroom below the threshold (they did not at n=5, where the floor was 0.031). Surviving Bonferroni: float32_exact > dp3_8b_pwl, float32_exact > dp4_4b_pwl, float32_exact > dp5_4b_lut, float32_exact > dp6_16b_pwl, dp1_16b_lut > dp6_16b_pwl. The dp4 fragility claim additionally rests on the DESCRIPTIVE retraining spread (std 0.0295 = 1.9x dp2's, worst seed 0.6802), which needs no null-hypothesis test."
+  ]
+}

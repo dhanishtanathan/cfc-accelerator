@@ -1,0 +1,62 @@
+design_point,block,area_um2,share_of_logic,cells
+dp1_16b_lut,physical (decap/fill/tap/diode),66029.6,,24075
+dp1_16b_lut,pre-activation regs,26048.7,0.1857,1740
+dp1_16b_lut,MAC datapath,24767.5,0.1765,2945
+dp1_16b_lut,weight/bias ROM + addressing,24049.3,0.1714,2755
+dp1_16b_lut,activation + blend,23660.2,0.1686,3271
+dp1_16b_lut,state regs (h),9381.5,0.0669,842
+dp1_16b_lut,state regs (x),8588.2,0.0612,737
+dp1_16b_lut,control FSM,7445.9,0.0531,877
+dp1_16b_lut,output regs,6406.1,0.0457,512
+dp1_16b_lut,unclassified,6085.8,0.0434,576
+dp1_16b_lut,clock tree,2861.5,0.0204,194
+dp1_16b_lut,accumulator,1001.0,0.0071,50
+dp2_8b_lut,physical (decap/fill/tap/diode),20165.6,,7528
+dp2_8b_lut,pre-activation regs,13863.3,0.2183,928
+dp2_8b_lut,MAC datapath,11202.0,0.1764,1231
+dp2_8b_lut,weight/bias ROM + addressing,10596.4,0.1668,1308
+dp2_8b_lut,activation + blend,7358.3,0.1158,911
+dp2_8b_lut,control FSM,4182.8,0.0659,466
+dp2_8b_lut,state regs (x),4177.8,0.0658,365
+dp2_8b_lut,state regs (h),3794.9,0.0597,317
+dp2_8b_lut,output regs,3203.1,0.0504,256
+dp2_8b_lut,unclassified,3143.0,0.0495,298
+dp2_8b_lut,clock tree,1436.4,0.0226,97
+dp2_8b_lut,accumulator,560.5,0.0088,28
+dp3_8b_pwl,physical (decap/fill/tap/diode),21438.1,,7730
+dp3_8b_pwl,pre-activation regs,15763.9,0.2377,1055
+dp3_8b_pwl,MAC datapath,11738.8,0.177,1275
+dp3_8b_pwl,weight/bias ROM + addressing,10329.9,0.1557,1319
+dp3_8b_pwl,activation + blend,6422.4,0.0968,821
+dp3_8b_pwl,control FSM,4843.4,0.073,489
+dp3_8b_pwl,state regs (h),4598.2,0.0693,428
+dp3_8b_pwl,state regs (x),4275.4,0.0645,376
+dp3_8b_pwl,output regs,3203.1,0.0483,256
+dp3_8b_pwl,unclassified,3072.9,0.0463,291
+dp3_8b_pwl,clock tree,1519.0,0.0229,103
+dp3_8b_pwl,accumulator,560.5,0.0085,28
+dp4_4b_pwl,physical (decap/fill/tap/diode),11129.4,,4041
+dp4_4b_pwl,pre-activation regs,7892.6,0.2257,528
+dp4_4b_pwl,weight/bias ROM + addressing,6721.4,0.1922,880
+dp4_4b_pwl,MAC datapath,5646.7,0.1615,624
+dp4_4b_pwl,activation + blend,3098.0,0.0886,368
+dp4_4b_pwl,control FSM,2806.4,0.0803,350
+dp4_4b_pwl,state regs (x),2153.3,0.0616,191
+dp4_4b_pwl,state regs (h),2094.5,0.0599,185
+dp4_4b_pwl,unclassified,1821.7,0.0521,174
+dp4_4b_pwl,output regs,1601.5,0.0458,128
+dp4_4b_pwl,clock tree,772.0,0.0221,52
+dp4_4b_pwl,accumulator,360.3,0.0103,18
+lstm_8b_lut,physical (decap/fill/tap/diode),23279.8,,8700
+lstm_8b_lut,pre-activation regs,12031.5,0.1544,806
+lstm_8b_lut,activation + blend,11098.1,0.1424,1507
+lstm_8b_lut,control FSM,10635.2,0.1364,1126
+lstm_8b_lut,MAC datapath,10184.8,0.1307,1140
+lstm_8b_lut,weight/bias ROM + addressing,9845.7,0.1263,1255
+lstm_8b_lut,unclassified,7897.6,0.1013,766
+lstm_8b_lut,state regs (x),4332.9,0.0556,384
+lstm_8b_lut,state regs (h),3935.0,0.0505,340
+lstm_8b_lut,output regs,3203.1,0.0411,256
+lstm_8b_lut,state regs (c),2565.0,0.0329,128
+lstm_8b_lut,clock tree,1656.6,0.0213,113
+lstm_8b_lut,accumulator,560.5,0.0072,28

@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "design_point": "float32_exact",
+      "W": 32,
+      "F": "-",
+      "nonlin": "exact",
+      "lut_bits": "-",
+      "auroc": 0.7905761308438032,
+      "balanced_accuracy": 0.7307905146440942,
+      "accuracy": 0.73
+    },
+    {
+      "design_point": "dp1_16b_lut",
+      "W": 16,
+      "F": 10,
+      "nonlin": "lut",
+      "lut_bits": 8,
+      "auroc": 0.7897153163493267,
+      "balanced_accuracy": 0.7129696050501118,
+      "accuracy": 0.735
+    },
+    {
+      "design_point": "dp2_8b_lut",
+      "W": 8,
+      "F": 4,
+      "nonlin": "lut",
+      "lut_bits": 6,
+      "auroc": 0.7901559713881658,
+      "balanced_accuracy": 0.7255231497612264,
+      "accuracy": 0.77
+    },
+    {
+      "design_point": "dp3_8b_pwl",
+      "W": 8,
+      "F": 4,
+      "nonlin": "pwl",
+      "lut_bits": "-",
+      "auroc": 0.7827673136439097,
+      "balanced_accuracy": 0.7113504539771679,
+      "accuracy": 0.7183333333333334
+    },
+    {
+      "design_point": "dp4_4b_pwl",
+      "W": 4,
+      "F": 2,
+      "nonlin": "pwl",
+      "lut_bits": "-",
+      "auroc": 0.7698038572687586,
+      "balanced_accuracy": 0.7029575126560226,
+      "accuracy": 0.6833333333333333
+    },
+    {
+      "design_point": "dp5_4b_lut",
+      "W": 4,
+      "F": 2,
+      "nonlin": "lut",
+      "lut_bits": 4,
+      "auroc": 0.7566047016867865,
+      "balanced_accuracy": 0.6546801664241356,
+      "accuracy": 0.8116666666666666
+    },
+    {
+      "design_point": "dp6_16b_pwl",
+      "W": 16,
+      "F": 10,
+      "nonlin": "pwl",
+      "lut_bits": "-",
+      "auroc": 0.7840995265520281,
+      "balanced_accuracy": 0.7070053903383822,
+      "accuracy": 0.725
+    }
+  ],
+  "frozen_design_points": [
+    "dp1_16b_lut",
+    "dp2_8b_lut",
+    "dp3_8b_pwl",
+    "dp4_4b_pwl",
+    "dp5_4b_lut",
+    "dp6_16b_pwl"
+  ]
+}

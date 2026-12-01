@@ -1,0 +1,66 @@
+{
+  "protocol": {
+    "keep": 24,
+    "dt_norm_hours": 8.0,
+    "seeds": [
+      1234,
+      1,
+      2,
+      3,
+      4
+    ],
+    "epochs": 40,
+    "note": "fixed-count subsampling (24 of 48 hourly steps, seeded per-sequence pattern shared by all models/seeds); dt normalized by /8h; hardware row uses 5-bit log-domain codes through the exact integer pipeline at dp2"
+  },
+  "models": {
+    "cfc_dt": {
+      "test_auroc_per_seed": [
+        0.7907,
+        0.7931,
+        0.7975,
+        0.7996,
+        0.7914
+      ],
+      "mean": 0.7945,
+      "std": 0.0035
+    },
+    "cfc_blind": {
+      "test_auroc_per_seed": [
+        0.7904,
+        0.7927,
+        0.7971,
+        0.8004,
+        0.7912
+      ],
+      "mean": 0.7944,
+      "std": 0.0038
+    },
+    "lstm_blind": {
+      "test_auroc_per_seed": [
+        0.7789,
+        0.7819,
+        0.7821,
+        0.7794,
+        0.7586
+      ],
+      "mean": 0.7762,
+      "std": 0.0089
+    },
+    "lstm_dtfeat": {
+      "test_auroc_per_seed": [
+        0.7665,
+        0.7777,
+        0.7874,
+        0.7984,
+        0.7926
+      ],
+      "mean": 0.7845,
+      "std": 0.0113
+    }
+  },
+  "hardware_dp2_int_pipeline": {
+    "test_auroc": 0.793,
+    "dt_encoding_max_rel_err": 0.2,
+    "note": "frozen-seed cfc_dt, exact integer pipeline, log-domain codes"
+  }
+}

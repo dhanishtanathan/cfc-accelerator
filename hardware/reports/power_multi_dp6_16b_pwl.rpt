@@ -1,0 +1,255 @@
+warning: In a derivation named 'neovim-unwrapped-0.9.5', 'structuredAttrs' disables the effect of the derivation attribute 'disallowedRequisites'; use 'outputChecks.<output>.disallowedRequisites' instead
+warning: Using 'builtins.derivation' to create a derivation named 'devshell-env.bash' that references the store path '/nix/store/i1aw9jjgxcvyd642s12kw3iasmarwd42-source' without a proper context. The resulting derivation will not have a correct store reference, so this is unreliable and may stop working in the future.
+OpenSTA 2.6.0 GITDIR-NOT Copyright (c) 2024, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/dhanishta/openlane2/cfc-accelerator/hardware/runs/dp6_16b_pwl/ppa/final/nl/cfc_top_dp6_16b_pwl.nl.v line 43153, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_TAPCELL_ROW_0_426.
+Warning: /home/dhanishta/openlane2/cfc-accelerator/hardware/runs/dp6_16b_pwl/ppa/final/nl/cfc_top_dp6_16b_pwl.nl.v line 54094, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_27.
+Warning: /home/dhanishta/openlane2/cfc-accelerator/hardware/runs/dp6_16b_pwl/ppa/final/nl/cfc_top_dp6_16b_pwl.nl.v line 54098, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_0_57.
+Warning: /home/dhanishta/openlane2/cfc-accelerator/hardware/runs/dp6_16b_pwl/ppa/final/nl/cfc_top_dp6_16b_pwl.nl.v line 54297, module sky130_ef_sc_hd__decap_12 not found. Creating black box for FILLER_1_36.
+==== vectorless @ nom_tt_025C_1v80 (OpenSTA default activity) ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.49e-03   3.13e-04   1.53e-08   1.80e-03  11.4%
+Combinational          4.41e-03   9.27e-03   3.10e-08   1.37e-02  86.9%
+Clock                  1.64e-04   1.06e-04   2.79e-08   2.69e-04   1.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.06e-03   9.69e-03   7.42e-08   1.57e-02 100.0%
+                          38.5%      61.5%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq0.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.72e-05   5.20e-06   1.53e-08   7.24e-05   3.9%
+Combinational          3.76e-04   1.12e-03   3.13e-08   1.49e-03  80.0%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.26e-04   1.24e-03   7.45e-08   1.86e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq1.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.74e-05   5.22e-06   1.52e-08   7.26e-05   3.9%
+Combinational          3.79e-04   1.12e-03   3.14e-08   1.50e-03  80.1%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.29e-04   1.24e-03   7.46e-08   1.87e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq2.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.74e-05   5.31e-06   1.53e-08   7.27e-05   3.9%
+Combinational          3.80e-04   1.12e-03   3.11e-08   1.50e-03  80.1%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.31e-04   1.24e-03   7.43e-08   1.88e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq3.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.79e-05   5.29e-06   1.52e-08   7.32e-05   3.9%
+Combinational          3.81e-04   1.12e-03   3.12e-08   1.51e-03  80.1%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.32e-04   1.25e-03   7.44e-08   1.88e-03 100.0%
+                          33.6%      66.4%       0.0%
+==== seq seq4.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.74e-05   5.27e-06   1.53e-08   7.27e-05   3.9%
+Combinational          3.81e-04   1.13e-03   3.14e-08   1.51e-03  80.2%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.32e-04   1.25e-03   7.46e-08   1.88e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq5.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.82e-05   5.33e-06   1.52e-08   7.36e-05   3.9%
+Combinational          3.86e-04   1.13e-03   3.10e-08   1.52e-03  80.3%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  15.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.37e-04   1.25e-03   7.42e-08   1.89e-03 100.0%
+                          33.7%      66.3%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq6.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.63e-05   5.05e-06   1.52e-08   7.14e-05   3.9%
+Combinational          3.71e-04   1.11e-03   3.11e-08   1.48e-03  79.9%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.2%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.20e-04   1.23e-03   7.43e-08   1.85e-03 100.0%
+                          33.5%      66.5%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq7.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.61e-05   5.08e-06   1.53e-08   7.12e-05   3.8%
+Combinational          3.74e-04   1.11e-03   3.14e-08   1.49e-03  80.0%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.23e-04   1.23e-03   7.46e-08   1.86e-03 100.0%
+                          33.5%      66.4%       0.0%
+==== seq seq8.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.74e-05   5.09e-06   1.53e-08   7.25e-05   3.9%
+Combinational          3.77e-04   1.12e-03   3.14e-08   1.50e-03  80.1%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.27e-04   1.24e-03   7.46e-08   1.87e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq9.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.73e-05   5.39e-06   1.52e-08   7.27e-05   3.9%
+Combinational          3.82e-04   1.12e-03   3.10e-08   1.51e-03  80.2%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.32e-04   1.25e-03   7.42e-08   1.88e-03 100.0%
+                          33.6%      66.3%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq10.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.56e-05   4.90e-06   1.52e-08   7.05e-05   3.8%
+Combinational          3.67e-04   1.10e-03   3.11e-08   1.47e-03  79.8%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.3%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.15e-04   1.22e-03   7.43e-08   1.84e-03 100.0%
+                          33.5%      66.5%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq11.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.75e-05   5.37e-06   1.52e-08   7.29e-05   3.9%
+Combinational          3.82e-04   1.12e-03   3.11e-08   1.50e-03  80.1%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.32e-04   1.25e-03   7.43e-08   1.88e-03 100.0%
+                          33.7%      66.3%       0.0%
+==== seq seq12.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.78e-05   5.38e-06   1.52e-08   7.32e-05   3.9%
+Combinational          3.84e-04   1.13e-03   3.10e-08   1.51e-03  80.2%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  15.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.34e-04   1.25e-03   7.42e-08   1.88e-03 100.0%
+                          33.7%      66.3%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq13.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.67e-05   5.19e-06   1.53e-08   7.19e-05   3.8%
+Combinational          3.80e-04   1.12e-03   3.11e-08   1.50e-03  80.2%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.30e-04   1.24e-03   7.43e-08   1.87e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq14.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.69e-05   5.23e-06   1.52e-08   7.22e-05   3.9%
+Combinational          3.75e-04   1.11e-03   3.11e-08   1.49e-03  80.0%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.25e-04   1.24e-03   7.43e-08   1.86e-03 100.0%
+                          33.6%      66.4%       0.0%
+Warning: sta_power_multi.tcl line 33, read_power_activities is deprecated. Use read_vcd.
+Annotated 11213 pin activities.
+
+==== seq seq15.vcd.pins activity-annotated @ nom_tt_025C_1v80 ====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.84e-05   5.38e-06   1.52e-08   7.38e-05   3.9%
+Combinational          3.78e-04   1.12e-03   3.12e-08   1.50e-03  80.0%
+Clock                  1.83e-04   1.17e-04   2.80e-08   3.00e-04  16.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.30e-04   1.24e-03   7.44e-08   1.87e-03 100.0%
+                          33.6%      66.4%       0.0%

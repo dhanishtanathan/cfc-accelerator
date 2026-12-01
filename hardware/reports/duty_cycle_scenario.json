@@ -1,0 +1,280 @@
+{
+  "battery_J": 2430.0,
+  "idle_models": {
+    "idle_clock_on": "no clock gating (as built): sequential+clock groups keep burning",
+    "idle_gated": "idealized gated idle: leakage only"
+  },
+  "corner": "nom_tt_025C_1v80 (ss-corner leakage deferred to Stage C)",
+  "design_points": {
+    "dp1_16b_lut": {
+      "p_active_w": 0.001861875,
+      "p_leakage_w": 7.335e-08,
+      "p_idle_clock_on_w": 0.00035779375,
+      "leakage_pct_of_active": 0.003939577039274924,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 5.563392,
+          "duty_cycle_pct": 0.5563392,
+          "energy_per_inference_uj": 10.35834048,
+          "p_avg_gated_uw": 10.431282405196802,
+          "p_avg_clock_on_uw": 366.1615435936,
+          "energy_per_day_gated_j": 0.9012627998090036,
+          "energy_per_day_clock_on_j": 31.636357366487044,
+          "cr2032_days_gated": 2696.2169086696663,
+          "cr2032_days_clock_on": 76.81036005030536
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 4.172544,
+          "duty_cycle_pct": 0.00011590400000000001,
+          "energy_per_inference_uj": 7.76875536,
+          "p_avg_gated_uw": 0.07550790258441602,
+          "p_avg_clock_on_uw": 357.795493290332,
+          "energy_per_day_gated_j": 0.006523882783293544,
+          "energy_per_day_clock_on_j": 30.913530620284682,
+          "cr2032_days_gated": 372477.5690671175,
+          "cr2032_days_clock_on": 78.60635622142412
+        }
+      }
+    },
+    "dp2_8b_lut": {
+      "p_active_w": 0.0011887500000000001,
+      "p_leakage_w": 3.5968749999999996e-08,
+      "p_idle_clock_on_w": 0.00043345625,
+      "leakage_pct_of_active": 0.0030257623554153516,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 3.7048240000000003,
+          "duty_cycle_pct": 0.37048240000000005,
+          "energy_per_inference_uj": 4.40410953,
+          "p_avg_gated_uw": 4.4399450221117505,
+          "p_avg_clock_on_uw": 436.25448041205,
+          "energy_per_day_gated_j": 0.38361124991045525,
+          "energy_per_day_clock_on_j": 37.69238710760112,
+          "cr2032_days_gated": 6334.537896287517,
+          "cr2032_days_clock_on": 64.46925192249131
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.7786180000000003,
+          "duty_cycle_pct": 7.718383333333334e-05,
+          "energy_per_inference_uj": 3.3030821475000005,
+          "p_avg_gated_uw": 0.03688624505668995,
+          "p_avg_clock_on_uw": 433.45683296466916,
+          "energy_per_day_gated_j": 0.0031869715728980114,
+          "energy_per_day_clock_on_j": 37.450670368147414,
+          "cr2032_days_gated": 762479.3458042445,
+          "cr2032_days_clock_on": 64.88535388319154
+        }
+      }
+    },
+    "dp3_8b_pwl": {
+      "p_active_w": 0.0011524999999999999,
+      "p_leakage_w": 3.6856249999999996e-08,
+      "p_idle_clock_on_w": 0.00043225625,
+      "leakage_pct_of_active": 0.003197939262472885,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 3.7199167500000003,
+          "duty_cycle_pct": 0.371991675,
+          "energy_per_inference_uj": 4.287204054375,
+          "p_avg_gated_uw": 4.323923202193283,
+          "p_avg_clock_on_uw": 434.93549678970777,
+          "energy_per_day_gated_j": 0.37358696466949964,
+          "energy_per_day_clock_on_j": 37.578426922630754,
+          "cr2032_days_gated": 6504.5096050118955,
+          "cr2032_days_clock_on": 64.66476111421757
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.7899375625000005,
+          "duty_cycle_pct": 7.7498265625e-05,
+          "energy_per_inference_uj": 3.21540304078125,
+          "p_avg_gated_uw": 0.0377493889483736,
+          "p_avg_clock_on_uw": 432.25680817641444,
+          "energy_per_day_gated_j": 0.003261547205139479,
+          "energy_per_day_clock_on_j": 37.34698822644221,
+          "cr2032_days_gated": 745045.1724785268,
+          "cr2032_days_clock_on": 65.06548761754033
+        }
+      }
+    },
+    "dp4_4b_pwl": {
+      "p_active_w": 0.0009516875000000001,
+      "p_leakage_w": 2.1875e-08,
+      "p_idle_clock_on_w": 0.00048499375,
+      "leakage_pct_of_active": 0.002298548630721744,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 2.766875,
+          "duty_cycle_pct": 0.27668750000000003,
+          "energy_per_inference_uj": 2.6332003515625004,
+          "p_avg_gated_uw": 2.6550148261718753,
+          "p_avg_clock_on_uw": 486.28503326953125,
+          "energy_per_day_gated_j": 0.22939328098125003,
+          "energy_per_day_clock_on_j": 42.0150268744875,
+          "cr2032_days_gated": 10593.161184170087,
+          "cr2032_days_clock_on": 57.83644997441504
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.07515625,
+          "duty_cycle_pct": 5.764322916666667e-05,
+          "energy_per_inference_uj": 1.974900263671875,
+          "p_avg_gated_uw": 0.02242357079711914,
+          "p_avg_clock_on_uw": 484.9940190173478,
+          "energy_per_day_gated_j": 0.0019373965168710938,
+          "energy_per_day_clock_on_j": 41.90348324309885,
+          "cr2032_days_gated": 1254260.5392542274,
+          "cr2032_days_clock_on": 57.9904058548689
+        }
+      }
+    },
+    "dp5_4b_lut": {
+      "p_active_w": 0.000912375,
+      "p_leakage_w": 2.005e-08,
+      "p_idle_clock_on_w": 0.00046304375,
+      "leakage_pct_of_active": 0.002197561309768462,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 2.79944375,
+          "duty_cycle_pct": 0.279944375,
+          "energy_per_inference_uj": 2.55414249140625,
+          "p_avg_gated_uw": 2.5741363625590625,
+          "p_avg_clock_on_uw": 464.3016275594922,
+          "energy_per_day_gated_j": 0.222405381725103,
+          "energy_per_day_clock_on_j": 40.11566062114012,
+          "cr2032_days_gated": 10925.994601171671,
+          "cr2032_days_clock_on": 60.574846889582076
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.0995828125,
+          "duty_cycle_pct": 5.832174479166666e-05,
+          "energy_per_inference_uj": 1.9156068685546874,
+          "p_avg_gated_uw": 0.02058210132553314,
+          "p_avg_clock_on_uw": 463.04401205782494,
+          "energy_per_day_gated_j": 0.0017782935545260633,
+          "energy_per_day_clock_on_j": 40.00700264179607,
+          "cr2032_days_gated": 1366478.5512016458,
+          "cr2032_days_clock_on": 60.73936659931962
+        }
+      }
+    },
+    "dp6_16b_pwl": {
+      "p_active_w": 0.00187,
+      "p_leakage_w": 7.438125e-08,
+      "p_idle_clock_on_w": 0.00037246874999999997,
+      "leakage_pct_of_active": 0.003977606951871658,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 5.434116,
+          "duty_cycle_pct": 0.5434116,
+          "energy_per_inference_uj": 10.16179692,
+          "p_avg_gated_uw": 10.235773973659274,
+          "p_avg_clock_on_uw": 380.60650852612497,
+          "energy_per_day_gated_j": 0.8843708713241613,
+          "energy_per_day_clock_on_j": 32.884402336657196,
+          "cr2032_days_gated": 2747.716007834565,
+          "cr2032_days_clock_on": 73.89521558344421
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 4.0755870000000005,
+          "duty_cycle_pct": 0.00011321075000000001,
+          "energy_per_inference_uj": 7.62134769,
+          "p_avg_gated_uw": 0.07649820681742903,
+          "p_avg_clock_on_uw": 372.47044536635957,
+          "energy_per_day_gated_j": 0.006609445069025868,
+          "energy_per_day_clock_on_j": 32.18144647965347,
+          "cr2032_days_gated": 367655.67678106826,
+          "cr2032_days_clock_on": 75.50934671430488
+        }
+      }
+    },
+    "lstm_8b_lut": {
+      "p_active_w": 0.0010931250000000001,
+      "p_leakage_w": 4.275625e-08,
+      "p_idle_clock_on_w": 0.0004571375,
+      "leakage_pct_of_active": 0.003911377930245855,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 3.741696,
+          "duty_cycle_pct": 0.3741696,
+          "energy_per_inference_uj": 4.09014144,
+          "p_avg_gated_uw": 4.1327377091104,
+          "p_avg_clock_on_uw": 459.5171718848,
+          "energy_per_day_gated_j": 0.35706853806713856,
+          "energy_per_day_clock_on_j": 39.702283650846724,
+          "cr2032_days_gated": 6805.416162269368,
+          "cr2032_days_clock_on": 61.20554730226899
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.8062720000000003,
+          "duty_cycle_pct": 7.7952e-05,
+          "energy_per_inference_uj": 3.0676060800000005,
+          "p_avg_gated_uw": 0.04360832947064801,
+          "p_avg_clock_on_uw": 457.13799576497604,
+          "energy_per_day_gated_j": 0.003767759666263988,
+          "energy_per_day_clock_on_j": 39.49672283409393,
+          "cr2032_days_gated": 644945.5950595503,
+          "cr2032_days_clock_on": 61.52409176344124
+        }
+      }
+    },
+    "dp2_8b_lut_ungated": {
+      "p_active_w": 0.002718125,
+      "p_leakage_w": 3.7825e-08,
+      "p_idle_clock_on_w": 0.001975,
+      "leakage_pct_of_active": 0.0013915842722464935,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 3.7048240000000003,
+          "duty_cycle_pct": 0.37048240000000005,
+          "energy_per_inference_uj": 10.070174735,
+          "p_avg_gated_uw": 10.1078596000322,
+          "p_avg_clock_on_uw": 1977.7531473350002,
+          "energy_per_day_gated_j": 0.8733190694427821,
+          "energy_per_day_clock_on_j": 170.877871929744,
+          "cr2032_days_gated": 2782.488193634031,
+          "cr2032_days_clock_on": 14.22068271659591
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 2.7786180000000003,
+          "duty_cycle_pct": 7.718383333333334e-05,
+          "energy_per_inference_uj": 7.552631051250001,
+          "p_avg_gated_uw": 0.03992292387500671,
+          "p_avg_clock_on_uw": 1975.0005735723616,
+          "energy_per_day_gated_j": 0.0034493406228005797,
+          "energy_per_day_clock_on_j": 170.64004955665206,
+          "cr2032_days_gated": 704482.4694718148,
+          "cr2032_days_clock_on": 14.240502193438747
+        }
+      }
+    },
+    "dp2_8b_lut_iso48": {
+      "p_active_w": 0.00079375,
+      "p_leakage_w": 3.5887499999999996e-08,
+      "p_idle_clock_on_w": 0.00028744375,
+      "leakage_pct_of_active": 0.004521259842519685,
+      "scenarios": {
+        "har_wearable_1hz": {
+          "t_inference_ms": 5.5572360000000005,
+          "duty_cycle_pct": 0.5557236,
+          "energy_per_inference_uj": 4.411056075,
+          "p_avg_gated_uw": 4.44674413969305,
+          "p_avg_clock_on_uw": 290.257413319525,
+          "energy_per_day_gated_j": 0.38419869366947956,
+          "energy_per_day_clock_on_j": 25.07824051080696,
+          "cr2032_days_gated": 6324.85232261225,
+          "cr2032_days_clock_on": 96.89674995153032
+        },
+        "icu_monitor_1_per_hour": {
+          "t_inference_ms": 4.167927,
+          "duty_cycle_pct": 0.00011577575,
+          "energy_per_inference_uj": 3.30829205625,
+          "p_avg_gated_uw": 0.03680642846660271,
+          "p_avg_clock_on_uw": 287.4443361798582,
+          "energy_per_day_gated_j": 0.0031800754195144745,
+          "energy_per_day_clock_on_j": 24.83519064593975,
+          "cr2032_days_gated": 764132.8205892066,
+          "cr2032_days_clock_on": 97.84503105464485
+        }
+      }
+    }
+  }
+}

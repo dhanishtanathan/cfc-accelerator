@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "lstm_top_8b_lut",
+    "VERILOG_FILES": [
+        "dir::../../../rtl/src/lstm_cell.v",
+        "dir::../../../rtl/src/generated/lstm_top_8b_lut.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 48,
+    "FP_CORE_UTIL": 38,
+    "PL_TARGET_DENSITY_PCT": 44,
+    "FP_IO_MIN_DISTANCE": 1,
+    "USE_LIGHTER": true
+}

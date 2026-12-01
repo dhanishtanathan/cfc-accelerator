@@ -1,0 +1,37 @@
+{
+  "float32_exact": {
+    "accuracy": 0.8554,
+    "balanced_accuracy": 0.8552,
+    "macro_f1": 0.8549
+  },
+  "dp1_16b_lut": {
+    "accuracy": 0.8524,
+    "balanced_accuracy": 0.851,
+    "macro_f1": 0.8511
+  },
+  "dp2_8b_lut": {
+    "accuracy": 0.8239,
+    "balanced_accuracy": 0.8177,
+    "macro_f1": 0.8192
+  },
+  "dp3_8b_pwl": {
+    "accuracy": 0.8527,
+    "balanced_accuracy": 0.8533,
+    "macro_f1": 0.8523
+  },
+  "dp4_4b_pwl": {
+    "accuracy": 0.3061,
+    "balanced_accuracy": 0.3058,
+    "macro_f1": 0.2334
+  },
+  "dp5_4b_lut": {
+    "accuracy": 0.2589,
+    "balanced_accuracy": 0.2573,
+    "macro_f1": 0.1321
+  },
+  "dp6_16b_pwl": {
+    "accuracy": 0.8375,
+    "balanced_accuracy": 0.8384,
+    "macro_f1": 0.8365
+  }
+}

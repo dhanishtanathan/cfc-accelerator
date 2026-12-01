@@ -1,0 +1,32 @@
+{
+  "phase": 1,
+  "model": "backbone-free CfC (default mode)",
+  "dataset": "PhysioNet Challenge 2012 set-a, in-hospital mortality",
+  "hidden_size": 16,
+  "input_size": 12,
+  "n_steps": 48,
+  "features": [
+    "HR",
+    "SysBP",
+    "DiasBP",
+    "MAP",
+    "Temp",
+    "RespRate",
+    "GCS",
+    "Urine",
+    "Glucose",
+    "WBC",
+    "Creatinine",
+    "HCO3"
+  ],
+  "test": {
+    "accuracy": 0.73,
+    "balanced_accuracy": 0.7307905146440942,
+    "auroc": 0.7905761308438032,
+    "pos_rate": 0.1616666615009308,
+    "n": 600
+  },
+  "best_val_auroc": 0.7640329874966747,
+  "numpy_ref_max_logit_diff": 2.3566127227425682e-07,
+  "params": 1873
+}

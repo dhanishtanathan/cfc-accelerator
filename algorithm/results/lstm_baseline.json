@@ -1,0 +1,18 @@
+{
+  "model": "single-layer LSTM (hardware baseline, R1)",
+  "dataset": "PhysioNet Challenge 2012 set-a, in-hospital mortality",
+  "hidden_size": 16,
+  "input_size": 12,
+  "n_steps": 48,
+  "test": {
+    "accuracy": 0.74,
+    "balanced_accuracy": 0.6951486954561292,
+    "auroc": 0.7866819700354574,
+    "pos_rate": 0.1616666615009308,
+    "n": 600
+  },
+  "best_val_auroc": 0.7663385652212468,
+  "numpy_ref_max_logit_diff": 2.0700134184536978e-07,
+  "params": 1937,
+  "protocol": "identical to train.py: SEED=1234 split, HIDDEN=16, EPOCHS=60, LR=3e-3, val-AUROC checkpoint, test once"
+}

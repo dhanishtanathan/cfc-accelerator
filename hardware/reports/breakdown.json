@@ -1,0 +1,942 @@
+{
+  "dp1_16b_lut": {
+    "design_point": "dp1_16b_lut",
+    "netlist": "hardware/runs/dp1_16b_lut/ppa/final/nl/cfc_top_dp1_16b_lut.nl.v",
+    "total_logic_area_um2": 140295.8,
+    "blocks": {
+      "physical (decap/fill/tap/diode)": {
+        "area_um2": 66029.6,
+        "cells": 24075,
+        "share_of_logic": null
+      },
+      "pre-activation regs": {
+        "area_um2": 26048.7,
+        "cells": 1740,
+        "share_of_logic": 0.1857
+      },
+      "MAC datapath": {
+        "area_um2": 24767.5,
+        "cells": 2945,
+        "share_of_logic": 0.1765
+      },
+      "weight/bias ROM + addressing": {
+        "area_um2": 24049.3,
+        "cells": 2755,
+        "share_of_logic": 0.1714
+      },
+      "activation + blend": {
+        "area_um2": 23660.2,
+        "cells": 3271,
+        "share_of_logic": 0.1686
+      },
+      "state regs (h)": {
+        "area_um2": 9381.5,
+        "cells": 842,
+        "share_of_logic": 0.0669
+      },
+      "state regs (x)": {
+        "area_um2": 8588.2,
+        "cells": 737,
+        "share_of_logic": 0.0612
+      },
+      "control FSM": {
+        "area_um2": 7445.9,
+        "cells": 877,
+        "share_of_logic": 0.0531
+      },
+      "output regs": {
+        "area_um2": 6406.1,
+        "cells": 512,
+        "share_of_logic": 0.0457
+      },
+      "unclassified": {
+        "area_um2": 6085.8,
+        "cells": 576,
+        "share_of_logic": 0.0434
+      },
+      "clock tree": {
+        "area_um2": 2861.5,
+        "cells": 194,
+        "share_of_logic": 0.0204
+      },
+      "accumulator": {
+        "area_um2": 1001.0,
+        "cells": 50,
+        "share_of_logic": 0.0071
+      }
+    },
+    "unclassified_examples": [
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ]
+    ]
+  },
+  "dp2_8b_lut": {
+    "design_point": "dp2_8b_lut",
+    "netlist": "hardware/runs/dp2_8b_lut/ppa/final/nl/cfc_top_dp2_8b_lut.nl.v",
+    "total_logic_area_um2": 63518.4,
+    "blocks": {
+      "physical (decap/fill/tap/diode)": {
+        "area_um2": 20165.6,
+        "cells": 7528,
+        "share_of_logic": null
+      },
+      "pre-activation regs": {
+        "area_um2": 13863.3,
+        "cells": 928,
+        "share_of_logic": 0.2183
+      },
+      "MAC datapath": {
+        "area_um2": 11202.0,
+        "cells": 1231,
+        "share_of_logic": 0.1764
+      },
+      "weight/bias ROM + addressing": {
+        "area_um2": 10596.4,
+        "cells": 1308,
+        "share_of_logic": 0.1668
+      },
+      "activation + blend": {
+        "area_um2": 7358.3,
+        "cells": 911,
+        "share_of_logic": 0.1158
+      },
+      "control FSM": {
+        "area_um2": 4182.8,
+        "cells": 466,
+        "share_of_logic": 0.0659
+      },
+      "state regs (x)": {
+        "area_um2": 4177.8,
+        "cells": 365,
+        "share_of_logic": 0.0658
+      },
+      "state regs (h)": {
+        "area_um2": 3794.9,
+        "cells": 317,
+        "share_of_logic": 0.0597
+      },
+      "output regs": {
+        "area_um2": 3203.1,
+        "cells": 256,
+        "share_of_logic": 0.0504
+      },
+      "unclassified": {
+        "area_um2": 3143.0,
+        "cells": 298,
+        "share_of_logic": 0.0495
+      },
+      "clock tree": {
+        "area_um2": 1436.4,
+        "cells": 97,
+        "share_of_logic": 0.0226
+      },
+      "accumulator": {
+        "area_um2": 560.5,
+        "cells": 28,
+        "share_of_logic": 0.0088
+      }
+    },
+    "unclassified_examples": [
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ]
+    ]
+  },
+  "dp3_8b_pwl": {
+    "design_point": "dp3_8b_pwl",
+    "netlist": "hardware/runs/dp3_8b_pwl/ppa/final/nl/cfc_top_dp3_8b_pwl.nl.v",
+    "total_logic_area_um2": 66327.4,
+    "blocks": {
+      "physical (decap/fill/tap/diode)": {
+        "area_um2": 21438.1,
+        "cells": 7730,
+        "share_of_logic": null
+      },
+      "pre-activation regs": {
+        "area_um2": 15763.9,
+        "cells": 1055,
+        "share_of_logic": 0.2377
+      },
+      "MAC datapath": {
+        "area_um2": 11738.8,
+        "cells": 1275,
+        "share_of_logic": 0.177
+      },
+      "weight/bias ROM + addressing": {
+        "area_um2": 10329.9,
+        "cells": 1319,
+        "share_of_logic": 0.1557
+      },
+      "activation + blend": {
+        "area_um2": 6422.4,
+        "cells": 821,
+        "share_of_logic": 0.0968
+      },
+      "control FSM": {
+        "area_um2": 4843.4,
+        "cells": 489,
+        "share_of_logic": 0.073
+      },
+      "state regs (h)": {
+        "area_um2": 4598.2,
+        "cells": 428,
+        "share_of_logic": 0.0693
+      },
+      "state regs (x)": {
+        "area_um2": 4275.4,
+        "cells": 376,
+        "share_of_logic": 0.0645
+      },
+      "output regs": {
+        "area_um2": 3203.1,
+        "cells": 256,
+        "share_of_logic": 0.0483
+      },
+      "unclassified": {
+        "area_um2": 3072.9,
+        "cells": 291,
+        "share_of_logic": 0.0463
+      },
+      "clock tree": {
+        "area_um2": 1519.0,
+        "cells": 103,
+        "share_of_logic": 0.0229
+      },
+      "accumulator": {
+        "area_um2": 560.5,
+        "cells": 28,
+        "share_of_logic": 0.0085
+      }
+    },
+    "unclassified_examples": [
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ]
+    ]
+  },
+  "dp4_4b_pwl": {
+    "design_point": "dp4_4b_pwl",
+    "netlist": "hardware/runs/dp4_4b_pwl/ppa/final/nl/cfc_top_dp4_4b_pwl.nl.v",
+    "total_logic_area_um2": 34968.5,
+    "blocks": {
+      "physical (decap/fill/tap/diode)": {
+        "area_um2": 11129.4,
+        "cells": 4041,
+        "share_of_logic": null
+      },
+      "pre-activation regs": {
+        "area_um2": 7892.6,
+        "cells": 528,
+        "share_of_logic": 0.2257
+      },
+      "weight/bias ROM + addressing": {
+        "area_um2": 6721.4,
+        "cells": 880,
+        "share_of_logic": 0.1922
+      },
+      "MAC datapath": {
+        "area_um2": 5646.7,
+        "cells": 624,
+        "share_of_logic": 0.1615
+      },
+      "activation + blend": {
+        "area_um2": 3098.0,
+        "cells": 368,
+        "share_of_logic": 0.0886
+      },
+      "control FSM": {
+        "area_um2": 2806.4,
+        "cells": 350,
+        "share_of_logic": 0.0803
+      },
+      "state regs (x)": {
+        "area_um2": 2153.3,
+        "cells": 191,
+        "share_of_logic": 0.0616
+      },
+      "state regs (h)": {
+        "area_um2": 2094.5,
+        "cells": 185,
+        "share_of_logic": 0.0599
+      },
+      "unclassified": {
+        "area_um2": 1821.7,
+        "cells": 174,
+        "share_of_logic": 0.0521
+      },
+      "output regs": {
+        "area_um2": 1601.5,
+        "cells": 128,
+        "share_of_logic": 0.0458
+      },
+      "clock tree": {
+        "area_um2": 772.0,
+        "cells": 52,
+        "share_of_logic": 0.0221
+      },
+      "accumulator": {
+        "area_um2": 360.3,
+        "cells": 18,
+        "share_of_logic": 0.0103
+      }
+    },
+    "unclassified_examples": [
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__mux2_1",
+        [
+          "h_out",
+          "hmem",
+          "port:rst_n",
+          "state"
+        ],
+        [
+          "cloneQ"
+        ]
+      ]
+    ]
+  },
+  "lstm_8b_lut": {
+    "design_point": "lstm_8b_lut",
+    "netlist": "hardware/runs/lstm_8b_lut/ppa/final/nl/lstm_top_8b_lut.nl.v",
+    "total_logic_area_um2": 77946.0,
+    "blocks": {
+      "physical (decap/fill/tap/diode)": {
+        "area_um2": 23279.8,
+        "cells": 8700,
+        "share_of_logic": null
+      },
+      "pre-activation regs": {
+        "area_um2": 12031.5,
+        "cells": 806,
+        "share_of_logic": 0.1544
+      },
+      "activation + blend": {
+        "area_um2": 11098.1,
+        "cells": 1507,
+        "share_of_logic": 0.1424
+      },
+      "control FSM": {
+        "area_um2": 10635.2,
+        "cells": 1126,
+        "share_of_logic": 0.1364
+      },
+      "MAC datapath": {
+        "area_um2": 10184.8,
+        "cells": 1140,
+        "share_of_logic": 0.1307
+      },
+      "weight/bias ROM + addressing": {
+        "area_um2": 9845.7,
+        "cells": 1255,
+        "share_of_logic": 0.1263
+      },
+      "unclassified": {
+        "area_um2": 7897.6,
+        "cells": 766,
+        "share_of_logic": 0.1013
+      },
+      "state regs (x)": {
+        "area_um2": 4332.9,
+        "cells": 384,
+        "share_of_logic": 0.0556
+      },
+      "state regs (h)": {
+        "area_um2": 3935.0,
+        "cells": 340,
+        "share_of_logic": 0.0505
+      },
+      "output regs": {
+        "area_um2": 3203.1,
+        "cells": 256,
+        "share_of_logic": 0.0411
+      },
+      "state regs (c)": {
+        "area_um2": 2565.0,
+        "cells": 128,
+        "share_of_logic": 0.0329
+      },
+      "clock tree": {
+        "area_um2": 1656.6,
+        "cells": 113,
+        "share_of_logic": 0.0213
+      },
+      "accumulator": {
+        "area_um2": 560.5,
+        "cells": 28,
+        "share_of_logic": 0.0072
+      }
+    },
+    "unclassified_examples": [
+      [
+        "sky130_fd_sc_hd__a22o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a22o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a221o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a221o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a22o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a22o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a22o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__a211o_1",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__or4_2",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ],
+      [
+        "sky130_fd_sc_hd__o22ai_2",
+        [
+          "aidx",
+          "cmem"
+        ],
+        [
+          "cmem",
+          "hmem"
+        ]
+      ]
+    ]
+  }
+}

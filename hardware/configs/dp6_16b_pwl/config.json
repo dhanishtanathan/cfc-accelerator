@@ -1,0 +1,12 @@
+{
+    "DESIGN_NAME": "cfc_top_dp6_16b_pwl",
+    "VERILOG_FILES": [
+        "dir::../../../rtl/src/cfc_cell.v",
+        "dir::../../../rtl/src/generated/cfc_top_dp6_16b_pwl.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 48,
+    "FP_CORE_UTIL": 30,
+    "PL_TARGET_DENSITY_PCT": 50,
+    "USE_LIGHTER": true
+}

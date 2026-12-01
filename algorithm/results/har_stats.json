@@ -1,0 +1,131 @@
+{
+  "dataset": "UCI-HAR (subject-wise test, n=2947 windows)",
+  "frozen_seed_mcnemar": {
+    "float32_exact_vs_dp1_16b_lut": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.8523922633186292,
+      "a_right_b_wrong": 39,
+      "a_wrong_b_right": 30,
+      "p_two_sided": 0.33555761823401514
+    },
+    "float32_exact_vs_dp2_8b_lut": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.8238887003732609,
+      "a_right_b_wrong": 194,
+      "a_wrong_b_right": 101,
+      "p_two_sided": 6.667912399912743e-08
+    },
+    "float32_exact_vs_dp3_8b_pwl": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.8527315914489311,
+      "a_right_b_wrong": 91,
+      "a_wrong_b_right": 83,
+      "p_two_sided": 0.5957764574073551
+    },
+    "float32_exact_vs_dp4_4b_pwl": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.30607397353240584,
+      "a_right_b_wrong": 1683,
+      "a_wrong_b_right": 64,
+      "p_two_sided": 0.0
+    },
+    "float32_exact_vs_dp5_4b_lut": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.2589073634204275,
+      "a_right_b_wrong": 1833,
+      "a_wrong_b_right": 75,
+      "p_two_sided": 0.0
+    },
+    "float32_exact_vs_dp6_16b_pwl": {
+      "acc_a": 0.8554462164913471,
+      "acc_b": 0.837461825585341,
+      "a_right_b_wrong": 126,
+      "a_wrong_b_right": 73,
+      "p_two_sided": 0.00021046855530054438
+    },
+    "dp2_8b_lut_vs_dp3_8b_pwl": {
+      "acc_a": 0.8238887003732609,
+      "acc_b": 0.8527315914489311,
+      "a_right_b_wrong": 152,
+      "a_wrong_b_right": 237,
+      "p_two_sided": 1.9124388819740522e-05
+    },
+    "dp1_16b_lut_vs_dp6_16b_pwl": {
+      "acc_a": 0.8523922633186292,
+      "acc_b": 0.837461825585341,
+      "a_right_b_wrong": 147,
+      "a_wrong_b_right": 103,
+      "p_two_sided": 0.0064220246081385665
+    },
+    "dp4_4b_pwl_vs_dp5_4b_lut": {
+      "acc_a": 0.30607397353240584,
+      "acc_b": 0.2589073634204275,
+      "a_right_b_wrong": 253,
+      "a_wrong_b_right": 114,
+      "p_two_sided": 3.0684005880724443e-13
+    },
+    "dp2_8b_lut_vs_dp4_4b_pwl": {
+      "acc_a": 0.8238887003732609,
+      "acc_b": 0.30607397353240584,
+      "a_right_b_wrong": 1580,
+      "a_wrong_b_right": 54,
+      "p_two_sided": 0.0
+    }
+  },
+  "across_seed_sign_tests": {
+    "float32_exact_vs_dp1_16b_lut": {
+      "a_higher_in": "9/20",
+      "p_one_sided": 0.7482776641845703,
+      "mean_diff": 0.00038773856931199056
+    },
+    "float32_exact_vs_dp2_8b_lut": {
+      "a_higher_in": "19/20",
+      "p_one_sided": 2.002716064453125e-05,
+      "mean_diff": 0.02059132485727467
+    },
+    "float32_exact_vs_dp3_8b_pwl": {
+      "a_higher_in": "18/20",
+      "p_one_sided": 0.00020122528076171875,
+      "mean_diff": 0.017761388308588012
+    },
+    "float32_exact_vs_dp4_4b_pwl": {
+      "a_higher_in": "20/20",
+      "p_one_sided": 9.5367431640625e-07,
+      "mean_diff": 0.33258561332331205
+    },
+    "float32_exact_vs_dp5_4b_lut": {
+      "a_higher_in": "20/20",
+      "p_one_sided": 9.5367431640625e-07,
+      "mean_diff": 0.43751475698945974
+    },
+    "float32_exact_vs_dp6_16b_pwl": {
+      "a_higher_in": "18/20",
+      "p_one_sided": 0.00020122528076171875,
+      "mean_diff": 0.012289451673711737
+    },
+    "dp2_8b_lut_vs_dp3_8b_pwl": {
+      "a_higher_in": "9/20",
+      "p_one_sided": 0.7482776641845703,
+      "mean_diff": -0.0028299365486866568
+    },
+    "dp1_16b_lut_vs_dp6_16b_pwl": {
+      "a_higher_in": "17/20",
+      "p_one_sided": 0.0012884140014648438,
+      "mean_diff": 0.011901713104399747
+    },
+    "dp4_4b_pwl_vs_dp5_4b_lut": {
+      "a_higher_in": "17/20",
+      "p_one_sided": 0.0012884140014648438,
+      "mean_diff": 0.10492914366614767
+    },
+    "dp2_8b_lut_vs_dp4_4b_pwl": {
+      "a_higher_in": "20/20",
+      "p_one_sided": 9.5367431640625e-07,
+      "mean_diff": 0.3119942884660374
+    }
+  },
+  "primary_instrument": "McNemar on the frozen-seed paired predictions is the PRE-DECLARED primary instrument for HAR (R5-10); across-seed sign tests are secondary and descriptive. Applied uniformly to every pair.",
+  "caveat": "10 pairs tested at each level with no family-wise correction; interpret borderline p-values descriptively (same rule as the PhysioNet analysis).",
+  "nonlinearity_ordering_note": "The LUT-vs-PWL ordering is PRECISION-DEPENDENT and does not generalize: at 16-bit LUT wins (dp1 0.8524 vs dp6 0.8375, p=6.4e-3), at 8-bit PWL wins (dp3 0.8527 vs dp2 0.8239, p=1.9e-5), at 4-bit PWL wins again (dp4 0.3061 vs dp5 0.2589, p=3.1e-13). Any claim that 'the nonlinearity is a free architectural variable' must be scoped to a precision.",
+  "precision_floor_note": "R5-3/S4 resolved: 4-bit fails on HAR under BOTH nonlinearities (dp4 0.3061, dp5 0.2589 vs float 0.8554), so the precision-floor claim is no longer confounded with the PWL hard-sigmoid. The LUT is in fact WORSE at 4 bits, matching the R5-7 pre-registered prediction that gate resolution was not the binding constraint \u2014 MAC range was."
+}

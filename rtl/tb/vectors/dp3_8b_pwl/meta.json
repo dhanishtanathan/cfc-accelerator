@@ -1,0 +1,15 @@
+{
+  "name": "dp3_8b_pwl",
+  "W": 8,
+  "F": 4,
+  "I": 3,
+  "nonlin": "pwl",
+  "lut_bits": null,
+  "input_size": 12,
+  "hidden_size": 16,
+  "n_steps": 48,
+  "n_seq": 16,
+  "n_cell": 64,
+  "nl_inmax": 8.0,
+  "layout": "weight [out,in] row-major; xin = concat(x_t, h_prev); seq_* at ts=1 (code 0b00001); seqts_* / cell_ts carry log-domain 5-bit dt codes {k[2:0],m1,m0}"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lstm_8b_lut",
+  "W": 8,
+  "F": 4,
+  "I": 3,
+  "nonlin": "lut",
+  "lut_bits": 6,
+  "input_size": 12,
+  "hidden_size": 16,
+  "n_steps": 48,
+  "n_seq": 16,
+  "n_cell": 64,
+  "nl_inmax": 8.0,
+  "cell": "lstm",
+  "layout": "gates i,f,g,o over xin = concat(x_t, h_prev); state = (h, c)"
+}

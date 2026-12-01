@@ -1,0 +1,74 @@
+{
+  "task": {
+    "name": "irregular exponential-decay accumulation",
+    "generator": "z <- z*exp(-lambda*dt) + pulse; label = sign(z_final)",
+    "lambda": 0.2,
+    "steps": 12,
+    "dt_hours_range": [
+      1,
+      8
+    ],
+    "dt_norm": 8.0,
+    "n_train": 6000,
+    "n_test": 3000,
+    "note": "\u0394t is NOT an input feature for the CfC models \u2014 it enters only through the cell's time-constant operand. lstm_dtfeat receives it as an ordinary input channel, which is the fair 'just feed the LSTM the timestamp' control.",
+    "seeds": [
+      1234,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "models": {
+    "cfc_dt": {
+      "test_auroc_per_seed": [
+        0.9987,
+        0.9987,
+        0.9987,
+        0.9971,
+        0.9988
+      ],
+      "mean": 0.9984,
+      "std": 0.0006
+    },
+    "cfc_blind": {
+      "test_auroc_per_seed": [
+        0.8232,
+        0.8232,
+        0.8226,
+        0.8235,
+        0.8227
+      ],
+      "mean": 0.8231,
+      "std": 0.0003
+    },
+    "lstm_blind": {
+      "test_auroc_per_seed": [
+        0.8214,
+        0.8213,
+        0.8219,
+        0.8218,
+        0.8219
+      ],
+      "mean": 0.8217,
+      "std": 0.0003
+    },
+    "lstm_dtfeat": {
+      "test_auroc_per_seed": [
+        0.997,
+        0.9967,
+        0.996,
+        0.9958,
+        0.9952
+      ],
+      "mean": 0.9962,
+      "std": 0.0006
+    }
+  },
+  "hardware_dp2_int_pipeline": {
+    "test_auroc": 0.9025,
+    "dt_encoding_max_rel_err": 0.2,
+    "float_cfc_dt_frozen_seed": 0.9987
+  }
+}

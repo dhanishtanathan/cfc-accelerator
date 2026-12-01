@@ -1,0 +1,224 @@
+{
+  "physionet": {
+    "IN": 12,
+    "H": 16,
+    "Xmax_data": 33.77,
+    "per_projection": {
+      "W1": {
+        "max_row_bound": 94.07748130677496,
+        "mean_row_bound": 77.65558473000766,
+        "req_int_bits": 7,
+        "w_inf": 0.4680549204349518,
+        "b_max": 0.2577204406261444
+      },
+      "W2": {
+        "max_row_bound": 103.65410053754306,
+        "mean_row_bound": 79.58957155270696,
+        "req_int_bits": 7,
+        "w_inf": 0.4887080192565918,
+        "b_max": 0.23997873067855835
+      },
+      "Wa": {
+        "max_row_bound": 105.41587739171432,
+        "mean_row_bound": 81.92769107283232,
+        "req_int_bits": 7,
+        "w_inf": 0.4480322599411011,
+        "b_max": 0.25672751665115356
+      },
+      "Wb": {
+        "max_row_bound": 100.60229075622078,
+        "mean_row_bound": 81.3952077278623,
+        "req_int_bits": 7,
+        "w_inf": 0.4243258237838745,
+        "b_max": 0.25062254071235657
+      }
+    },
+    "per_projection_xmax1": {
+      "W1": 3,
+      "W2": 3,
+      "Wa": 3,
+      "Wb": 3
+    },
+    "coarse_bound": {
+      "N": 28,
+      "w_inf": 0.4887080192565918,
+      "b_max": 0.2577204406261444,
+      "value": 13.941544979810715,
+      "req_int_bits": 4
+    },
+    "req_int_bits_overall": 7,
+    "design_points": {
+      "dp1_16b_lut": {
+        "int_bits": 5,
+        "margin_bits_vs_worst_row": -2,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.0,
+        "measured_mac_sat_pct": 0.0,
+        "predicted_gate_sat_pct_from_float": 0.0,
+        "measured_gate_sat_pct": 0.0,
+        "bfp_shared_exponents": {
+          "W1": 2,
+          "W2": 2,
+          "Wa": 2,
+          "Wb": 2
+        }
+      },
+      "dp2_8b_lut": {
+        "int_bits": 3,
+        "margin_bits_vs_worst_row": -4,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.007,
+        "measured_mac_sat_pct": 0.0001,
+        "predicted_gate_sat_pct_from_float": 0.065,
+        "measured_gate_sat_pct": 0.0004,
+        "bfp_shared_exponents": {
+          "W1": 4,
+          "W2": 4,
+          "Wa": 4,
+          "Wb": 4
+        }
+      },
+      "dp3_8b_pwl": {
+        "int_bits": 3,
+        "margin_bits_vs_worst_row": -4,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.007,
+        "measured_mac_sat_pct": 0.0001,
+        "predicted_gate_sat_pct_from_float": 0.065,
+        "measured_gate_sat_pct": 0.0009,
+        "bfp_shared_exponents": {
+          "W1": 4,
+          "W2": 4,
+          "Wa": 4,
+          "Wb": 4
+        }
+      },
+      "dp4_4b_pwl": {
+        "int_bits": 1,
+        "margin_bits_vs_worst_row": -6,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 5.538,
+        "measured_mac_sat_pct": 3.9289,
+        "predicted_gate_sat_pct_from_float": 13.41,
+        "measured_gate_sat_pct": 8.9062,
+        "bfp_shared_exponents": {
+          "W1": 6,
+          "W2": 6,
+          "Wa": 6,
+          "Wb": 6
+        }
+      }
+    }
+  },
+  "har": {
+    "IN": 9,
+    "H": 16,
+    "Xmax_data": 10.588,
+    "per_projection": {
+      "W1": {
+        "max_row_bound": 36.68957126341839,
+        "mean_row_bound": 24.871788498112085,
+        "req_int_bits": 6,
+        "w_inf": 0.7978385090827942,
+        "b_max": 0.3509167730808258
+      },
+      "W2": {
+        "max_row_bound": 35.62650987111675,
+        "mean_row_bound": 23.9580077845645,
+        "req_int_bits": 6,
+        "w_inf": 1.088560938835144,
+        "b_max": 0.31463712453842163
+      },
+      "Wa": {
+        "max_row_bound": 34.5003015121303,
+        "mean_row_bound": 25.834613373763787,
+        "req_int_bits": 6,
+        "w_inf": 1.2923535108566284,
+        "b_max": 0.3497805893421173
+      },
+      "Wb": {
+        "max_row_bound": 36.02588064742511,
+        "mean_row_bound": 25.50026154721469,
+        "req_int_bits": 6,
+        "w_inf": 0.8158287405967712,
+        "b_max": 0.4230146110057831
+      }
+    },
+    "per_projection_xmax1": {
+      "W1": 3,
+      "W2": 3,
+      "Wa": 3,
+      "Wb": 3
+    },
+    "coarse_bound": {
+      "N": 25,
+      "w_inf": 1.2923535108566284,
+      "b_max": 0.4230146110057831,
+      "value": 32.73185238242149,
+      "req_int_bits": 6
+    },
+    "req_int_bits_overall": 6,
+    "design_points": {
+      "dp1_16b_lut": {
+        "int_bits": 5,
+        "margin_bits_vs_worst_row": -1,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.0,
+        "measured_mac_sat_pct": 0.0,
+        "predicted_gate_sat_pct_from_float": 0.0,
+        "measured_gate_sat_pct": 0.0,
+        "bfp_shared_exponents": {
+          "W1": 1,
+          "W2": 1,
+          "Wa": 1,
+          "Wb": 1
+        }
+      },
+      "dp2_8b_lut": {
+        "int_bits": 3,
+        "margin_bits_vs_worst_row": -3,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.002,
+        "measured_mac_sat_pct": 0.0052,
+        "predicted_gate_sat_pct_from_float": 1.164,
+        "measured_gate_sat_pct": 1.1695,
+        "bfp_shared_exponents": {
+          "W1": 3,
+          "W2": 3,
+          "Wa": 3,
+          "Wb": 3
+        }
+      },
+      "dp3_8b_pwl": {
+        "int_bits": 3,
+        "margin_bits_vs_worst_row": -3,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 0.002,
+        "measured_mac_sat_pct": 0.0122,
+        "predicted_gate_sat_pct_from_float": 1.164,
+        "measured_gate_sat_pct": 1.2887,
+        "bfp_shared_exponents": {
+          "W1": 3,
+          "W2": 3,
+          "Wa": 3,
+          "Wb": 3
+        }
+      },
+      "dp4_4b_pwl": {
+        "int_bits": 1,
+        "margin_bits_vs_worst_row": -5,
+        "guaranteed_safe": false,
+        "predicted_mac_sat_pct_from_float": 36.341,
+        "measured_mac_sat_pct": 29.0631,
+        "predicted_gate_sat_pct_from_float": 51.874,
+        "measured_gate_sat_pct": 40.4379,
+        "bfp_shared_exponents": {
+          "W1": 5,
+          "W2": 5,
+          "Wa": 5,
+          "Wb": 5
+        }
+      }
+    }
+  }
+}

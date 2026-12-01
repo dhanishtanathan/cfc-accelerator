@@ -1,0 +1,89 @@
+{
+  "epochs_ft": 30,
+  "lr_ft": 0.001,
+  "protocol": "init from frozen-seed float checkpoint; STE fake-quant fine-tune on train split; selection on val via exact integer pipeline; single test eval via exact integer pipeline",
+  "benchmarks": {
+    "physionet": {
+      "dp2_8b_lut": {
+        "ptq": {
+          "auroc": 0.7902,
+          "balanced_accuracy": 0.7255,
+          "accuracy": 0.77
+        },
+        "qat": {
+          "auroc": 0.7917,
+          "balanced_accuracy": 0.7006,
+          "accuracy": 0.77
+        },
+        "best_val_sel": 0.755
+      },
+      "dp4_4b_pwl": {
+        "ptq": {
+          "auroc": 0.7698,
+          "balanced_accuracy": 0.703,
+          "accuracy": 0.6833
+        },
+        "qat": {
+          "auroc": 0.7925,
+          "balanced_accuracy": 0.7322,
+          "accuracy": 0.7183
+        },
+        "best_val_sel": 0.7684
+      },
+      "dp5_4b_lut": {
+        "ptq": {
+          "auroc": 0.7566,
+          "balanced_accuracy": 0.6547,
+          "accuracy": 0.8117
+        },
+        "qat": {
+          "auroc": 0.7905,
+          "balanced_accuracy": 0.6622,
+          "accuracy": 0.8033
+        },
+        "best_val_sel": 0.7708
+      }
+    },
+    "har": {
+      "dp2_8b_lut": {
+        "ptq": {
+          "accuracy": 0.8239,
+          "balanced_accuracy": 0.8177,
+          "macro_f1": 0.8192
+        },
+        "qat": {
+          "accuracy": 0.8432,
+          "balanced_accuracy": 0.8397,
+          "macro_f1": 0.8411
+        },
+        "best_val_sel": 0.8836
+      },
+      "dp4_4b_pwl": {
+        "ptq": {
+          "accuracy": 0.3061,
+          "balanced_accuracy": 0.3058,
+          "macro_f1": 0.2334
+        },
+        "qat": {
+          "accuracy": 0.7038,
+          "balanced_accuracy": 0.7008,
+          "macro_f1": 0.6847
+        },
+        "best_val_sel": 0.7266
+      },
+      "dp5_4b_lut": {
+        "ptq": {
+          "accuracy": 0.2589,
+          "balanced_accuracy": 0.2573,
+          "macro_f1": 0.1321
+        },
+        "qat": {
+          "accuracy": 0.416,
+          "balanced_accuracy": 0.4048,
+          "macro_f1": 0.3076
+        },
+        "best_val_sel": 0.3935
+      }
+    }
+  }
+}
